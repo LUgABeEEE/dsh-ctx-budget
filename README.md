@@ -53,7 +53,7 @@ ctxbudget capabilities --doc CAPABILITIES.md    # 校验能力地图里的失效
 
 ```bash
 dsh plugin add --profile web \
-  https://github.com/LUgABeEEE/dsh-ctx-budget/releases/download/v0.2.0/dsh-ctx-budget-0.2.0.tgz
+  https://github.com/LUgABeEEE/dsh-ctx-budget/releases/download/v0.2.1/dsh-ctx-budget-0.2.1.tgz
 ```
 
 | 工具 | 作用 |
