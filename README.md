@@ -1,5 +1,7 @@
 # dsh-ctx-budget
 
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
 审计并压缩 agent 每轮请求的**静态上下文**。一个会话在真正开始干活之前，就已经背着
 六层常驻内容：规则（AGENTS.md）、记忆库、技能元数据、工具 schema、会话日志、知识库。
 这些内容每一轮都要重新进 prompt，占用预算、推高成本，还会因为过期链接和重复条目
