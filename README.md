@@ -256,7 +256,7 @@ CI 在 Ubuntu 上跑 Python 3.10 / 3.11 / 3.12 / 3.13，`fail-fast: false`，
 
 ## 许可
 
-[MIT](LICENSE)
+[MIT + NO CLAUDE License (MITNC-1.0)](LICENSE)
 
 ## English summary
 
@@ -276,4 +276,4 @@ Token counts are estimates (2 chars/token for CJK, 3.5 for English). Tool descri
 logs are truncated and system prompts are not persisted, so tool-surface numbers are a
 lower bound and static-context numbers exist only for cold-start sessions (otherwise
 `null`). Paths are never hard-coded: use `--dsh-home` / `--workspace` / `--out` or
-`$DSH_HOME`. Licensed MIT.
+`$DSH_HOME`. Licensed under the MIT + NO CLAUDE License (MITNC-1.0).
