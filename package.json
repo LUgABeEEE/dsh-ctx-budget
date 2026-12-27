@@ -1,6 +1,6 @@
 {
   "name": "dsh-ctx-budget",
-  "version": "0.2.1",
+  "version": "0.2.2",
   "description": "Audit the static context a DSH agent pays for on every request: rules, memory, skills, tool surface, sessions and KB — four read-only DSH tools backed by a bundled Python CLI.",
   "type": "module",
   "main": "lib/index.js",
@@ -31,7 +31,7 @@
   },
   "engines": {
     "node": ">=20",
-    "dsh": ">=0.2.0-rc.1 <0.4.0-0"
+    "dsh": ">=0.2.0-rc.1 <0.5.0-0"
   },
   "keywords": [
     "dsh-plugin",
